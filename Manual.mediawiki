@@ -1,0 +1,35 @@
+
+=== Oh-my-zsh ===
+
+* git clone https://github.com/amonthedeamon/oh-my-zsh ~/.oh-my-zsh
+
+=== VIM ===
+
+==== Hotkeys ====
+
+* nerdtree
+** toggle F2
+** sync F3
+* taglist
+** toggle F8
+* build: F7
+** set makeprg=make\ -j\ 6\ -l\ 6\ O=../build-linux\ uImage\ tag
+
+* windows: CTRL+W
+** create new: +N
+** split vert +V
+** one window +O
+** close current +C
+** jump: +arrow keys
+** resize height + -
+** resize width < >
+
+* ctags
+** search CTRL+]
+** open definition in a new window CTRL+W CTRL+]
+** back CTRL+T
+** set tags=./tags,./TAGS,tags,TAGS,../build-linux/tags
+
+* diff
+** dg: diff get
+** dp: diff put
