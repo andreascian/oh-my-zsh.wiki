@@ -1,3 +1,10 @@
+
+[[Manual]]
+
+
+***
+
+
 Welcome to the oh-my-zsh wiki!
 
 * Read our user [[Testimonials]]
