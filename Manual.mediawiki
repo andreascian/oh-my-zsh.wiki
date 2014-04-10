@@ -28,6 +28,7 @@
 ** open definition in a new window CTRL+W CTRL+]
 ** back CTRL+T
 ** set tags=./tags,./TAGS,tags,TAGS,../build-linux/tags
+** tselect [tag]
 
 * diff
 ** do: diff get (diff obtain)
