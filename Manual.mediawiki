@@ -6,6 +6,14 @@
 * ./script/bootstrap
 * chsh -s /bin/zsh
 
+=== Terminal ===
+
+==== Gnome Terminal ====
+
+* create new Profile (Solarized) and make it the default one
+* cd ~/.oh-my-zsh/solarized/gnome-terminal-colors-solarized
+* ./install
+
 === VIM ===
 
 ==== Hotkeys ====
