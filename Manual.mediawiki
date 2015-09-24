@@ -1,6 +1,10 @@
 === Oh-my-zsh ===
 
-* git clone https://github.com/amonthedeamon/oh-my-zsh ~/.oh-my-zsh
+* apt-get install git zsh
+* git clone https://github.com/andreascian/oh-my-zsh ~/.oh-my-zsh
+* cd ~/.oh-my-zsh
+* ./script/bootstrap
+* chsh -s /bin/zsh
 
 === VIM ===
 
